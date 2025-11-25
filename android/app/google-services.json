@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "953150349812",
+    "project_id": "skynet-73e87",
+    "storage_bucket": "skynet-73e87.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:953150349812:android:9ddf12b804840f748d19a1",
+        "android_client_info": {
+          "package_name": "com.example.skynet_v1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNeYyXW_4tQuPNvD2A_RPaBksB1ZZJ_VA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
